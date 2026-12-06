@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 800 440" role="img" aria-labelledby="t">
+  <title id="t">Illustration of a pan of menemen with tomatoes, green peppers and eggs</title>
+  <rect width="800" height="500" fill="#f3dfc8"/>
+  <!-- table cloth stripes -->
+  <g fill="#ecd2b4">
+    <rect x="0" y="40" width="800" height="22"/>
+    <rect x="0" y="120" width="800" height="22"/>
+    <rect x="0" y="360" width="800" height="22"/>
+    <rect x="0" y="440" width="800" height="22"/>
+  </g>
+  <!-- pan shadow, handle and body -->
+  <ellipse cx="380" cy="268" rx="205" ry="200" fill="#000" opacity=".15"/>
+  <rect x="540" y="232" width="230" height="36" rx="18" fill="#3a2f2a"/>
+  <circle cx="755" cy="250" r="7" fill="#f3dfc8"/>
+  <circle cx="370" cy="250" r="200" fill="#2d2d2d"/>
+  <circle cx="370" cy="250" r="182" fill="#3c3c3c"/>
+  <!-- tomato base -->
+  <ellipse cx="370" cy="250" rx="165" ry="162" fill="#d6432a"/>
+  <g fill="#b9331d">
+    <ellipse cx="290" cy="190" rx="34" ry="22"/>
+    <ellipse cx="440" cy="320" rx="38" ry="24"/>
+    <ellipse cx="300" cy="330" rx="30" ry="20"/>
+    <ellipse cx="455" cy="200" rx="28" ry="18"/>
+  </g>
+  <!-- green peppers -->
+  <g fill="#5fa23d" stroke="#3f7a26" stroke-width="3">
+    <rect x="250" y="240" width="46" height="18" rx="9" transform="rotate(-20 273 249)"/>
+    <rect x="380" y="150" width="46" height="18" rx="9" transform="rotate(25 403 159)"/>
+    <rect x="420" y="270" width="46" height="18" rx="9" transform="rotate(-35 443 279)"/>
+    <rect x="320" y="300" width="42" height="16" rx="8" transform="rotate(15 341 308)"/>
+    <rect x="330" y="205" width="40" height="16" rx="8" transform="rotate(-10 350 213)"/>
+  </g>
+  <!-- egg whites and yolks -->
+  <g>
+    <ellipse cx="330" cy="260" rx="52" ry="40" fill="#fff6dc"/>
+    <ellipse cx="410" cy="230" rx="46" ry="36" fill="#fff6dc"/>
+    <ellipse cx="385" cy="305" rx="40" ry="30" fill="#fff6dc"/>
+    <ellipse cx="330" cy="258" rx="26" ry="20" fill="#f7b928"/>
+    <ellipse cx="410" cy="228" rx="22" ry="17" fill="#f7b928"/>
+    <ellipse cx="385" cy="303" rx="18" ry="14" fill="#f7b928"/>
+    <ellipse cx="324" cy="251" rx="8" ry="5" fill="#fde28a"/>
+    <ellipse cx="404" cy="222" rx="7" ry="4" fill="#fde28a"/>
+  </g>
+  <!-- chili flakes -->
+  <g fill="#8e1a10">
+    <circle cx="300" cy="215" r="3"/><circle cx="360" cy="190" r="3"/><circle cx="450" cy="250" r="3"/>
+    <circle cx="395" cy="340" r="3"/><circle cx="270" cy="290" r="3"/><circle cx="440" cy="180" r="3"/>
+  </g>
+  <!-- bread -->
+  <g>
+    <ellipse cx="120" cy="420" rx="85" ry="42" fill="#d8a45e" transform="rotate(-15 120 420)"/>
+    <ellipse cx="120" cy="414" rx="72" ry="32" fill="#efc589" transform="rotate(-15 120 414)"/>
+  </g>
+  <!-- tea glass -->
+  <g>
+    <path d="M640 330 h70 l-8 90 a10 10 0 0 1 -10 9 h-34 a10 10 0 0 1 -10 -9 z" fill="#ffffff" opacity=".55" stroke="#c9a77f" stroke-width="3"/>
+    <path d="M646 360 h58 l-5 58 a8 8 0 0 1 -8 7 h-32 a8 8 0 0 1 -8 -7 z" fill="#a8421a"/>
+  </g>
+</svg>
